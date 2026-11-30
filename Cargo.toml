@@ -1,0 +1,29 @@
+[package]
+name = "windComic"
+version = "0.1.0"
+edition = "2024"
+
+# build.rs 把 assets/221.ico 编进 exe 的图标资源（资源管理器 / 任务栏固定项
+# /「打开方式」列表看到的那张图）。本机没有 vcvars64.bat，rc.exe 需自行定位，
+# 细节见 build.rs。
+[build-dependencies]
+winresource = "0.1"
+
+[dependencies]
+anyhow = "1"
+eframe = "0.28"
+egui = "0.28"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "gif", "bmp", "tiff", "webp", "qoi", "ico"] }
+lopdf = "0.45.0"
+lru = "0.13"
+quick-xml = "0.41"
+rfd = "0.15"
+sevenz-rust = { version = "0.6.1", default-features = false }
+walkdir = "2"
+zip = { version = "8.6.0", default-features = false, features = ["deflate", "bzip2", "zstd", "lzma"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,11 @@
+# 构建产物
+/target
+*.exe
+*.pdb
+*.dSYM
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
