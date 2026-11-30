@@ -2,6 +2,7 @@
 name = "windComic"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 # build.rs 把 assets/221.ico 编进 exe 的图标资源（资源管理器 / 任务栏固定项
 # /「打开方式」列表看到的那张图）。本机没有 vcvars64.bat，rc.exe 需自行定位，

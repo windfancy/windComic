@@ -29,3 +29,7 @@ windComic.exe "D:\书\xxx.cbz"
 ## 文档
 
 完整功能、快捷键、性能设计、已知限制与目录结构见 [功能说明书.md](功能说明书.md)。
+
+## 许可证
+
+[MIT](LICENSE) © 2025 windfancy
